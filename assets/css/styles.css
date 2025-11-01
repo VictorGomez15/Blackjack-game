@@ -1,0 +1,38 @@
+html,
+body {
+    margin: 0;
+    background-color: #2F4F30;
+}
+
+h1 {
+    color: white;
+}
+
+.titulo {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    font-size: 25px;
+}
+
+.carta {
+    position: relative;
+    width: 150px;
+    left: 100px;
+    margin-left: -75px;
+}
+
+.btn {
+    margin: 1rem 0;
+}
+
+main {
+    width: 100%;
+    background-color: #2F4F30;
+}
+
+#computardora-cartas,
+#jugador-cartas {
+    height: 240px;
+}
